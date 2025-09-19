@@ -91,3 +91,5 @@ def main(stdscr):
 
 
 wrapper(main)
+
+abcdefghijklmnopqrstuvwxyz
