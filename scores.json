@@ -1,0 +1,29 @@
+{
+    "highscore": 42,
+    "history": [
+        42,
+        41,
+        {
+            "mode": "15",
+            "wpm": 66
+        },
+        {
+            "mode": "infinite",
+            "wpm": 36
+        },
+        {
+            "mode": "15",
+            "wpm": 49
+        },
+        {
+            "mode": "15",
+            "wpm": 53
+        }
+    ],
+    "highscores": {
+        "15": 66,
+        "30": 0,
+        "60": 0,
+        "infinite": 36
+    }
+}
